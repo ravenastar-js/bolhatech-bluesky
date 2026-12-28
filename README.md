@@ -10,7 +10,7 @@
 <br> <br> 
 
 ➤ `bolhatech` in text, [hashtag](https://bsky.app/hashtag/bolhatech) or [@bolhatech.xrav.win](https://bsky.app/profile/bolhatech.xrav.win)<br>
-(BETA) by [RavenaStar](https://bsky.app/profile/ravenastar.bolhatech.blue)
+(BETA) by [RavenaStar](https://bsky.app/profile/ravenastar.com)
  
  inspired by [@samsantosb.bsky.social](https://bsky.app/profile/samsantosb.bsky.social)
 
