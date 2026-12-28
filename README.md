@@ -1,15 +1,15 @@
 > [!WARNING]
-> Caso seja seguidor(a) de [@bolhatech.blue](https://bsky.app/profile/bolhatech.blue) e não estiver presente na lista "onlyoptin" em [onlyoptin.json](./src/json/README.md), `BolhaTech` irá repostar publicações que contenham tags, gatilhos e menções.
+> Caso seja seguidor(a) de [@bolhatech.xrav.win](https://bsky.app/profile/bolhatech.xrav.win) e não estiver presente na lista "onlyoptin" em [onlyoptin.json](./src/json/README.md), `BolhaTech` irá repostar publicações que contenham tags, gatilhos e menções.
 >
-> If you are a follower of [@bolhatech.blue](https://bsky.app/profile/bolhatech.blue) and you are not listed in the "onlyoptin" list in [onlyoptin.json](./src/json/README.md), `BolhaTech` will repost publications containing tags, triggers, and mentions.
+> If you are a follower of [@bolhatech.xrav.win](https://bsky.app/profile/bolhatech.xrav.win) and you are not listed in the "onlyoptin" list in [onlyoptin.json](./src/json/README.md), `BolhaTech` will repost publications containing tags, triggers, and mentions.
 
 <div align="center">
-<a href="https://bsky.app/profile/bolhatech.blue" >
+<a href="https://bsky.app/profile/bolhatech.xrav.win" >
   <img src="https://i.imgur.com/xSARWn5.png" width="500">
 </a>
 <br> <br> 
 
-➤ `bolhatech` in text, [hashtag](https://bsky.app/hashtag/bolhatech) or [@bolhatech.blue](https://bsky.app/profile/bolhatech.blue)<br>
+➤ `bolhatech` in text, [hashtag](https://bsky.app/hashtag/bolhatech) or [@bolhatech.xrav.win](https://bsky.app/profile/bolhatech.xrav.win)<br>
 (BETA) by [RavenaStar](https://bsky.app/profile/ravenastar.bolhatech.blue)
  
  inspired by [@samsantosb.bsky.social](https://bsky.app/profile/samsantosb.bsky.social)
